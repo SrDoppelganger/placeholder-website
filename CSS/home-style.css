@@ -9,11 +9,8 @@
 }
 
 body{
-    background-image: url(IMGs/22801379.gif);
-    background-size: 200%;
-    background-color: var(--primary-color);
+    height: 100vh;
 }
-
 .text{
     color: var(--font-color);
     font-family: "Open Sans", Arial;

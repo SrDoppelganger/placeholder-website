@@ -6,7 +6,20 @@
     <link rel="stylesheet" href="CSS/home-style.css">
     <title>Home</title>
 </head>
-<body>
+<body id="background">
+    <script src="balatroShader.js"></script>
+    <script>
+        const fx = new BalatroShader({
+            container: "#background",
+            colours: { c1: "#2c2c2a", c2: "#a07cff", c3: "#162325" },
+            speed: 1.4,
+            contrast: 2,
+            spinAmount: 0.5,
+            pixelSizeFac: 1000,
+            spinEase: 0.5 
+        });
+    </script>
+
     <div class="right-div">
         <div class="nav-div">
             <nav>
